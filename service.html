@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>ServicePlatform-our services</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+                <!--Header and Navigation Zone-->
+        <header>
+                 <nav>
+                <ul>
+                    <li><a href="service.html" class="active">Services</a></li>
+                    <li><a href="Home.html">Home</a></li>
+                    <li><a href="contact.html">contact us</a></li>
+                </ul>
+            </nav>
+            <div class="log">
+                <img src="sevice.jpg" alt="contact">
+                <h1>ServicePlatform</h1>
+            </div>
+                             </header>
+        <!--Main conent zone-->
+        <main>
+            <section>
+                <h2><b></b><u>our services catalog</u></b></h2>
+                <p>Select from our verified enterprise service tiers below</p>
+                <dl>
+                    <dt>Information access</dt>
+                     <dd>Provides users with important information,Announcements,Updates and Frequent asked questions(FAQs) about the platform and its services</dd>
+                      <div class="service1">
+                    <img src="services 1.jpg" alt="service 1">
+                      </div>
+                    <dt>online service requests</dt>
+                    <dd>Allows users to request services online</dd>
+                    <div class="service 2">
+                    <img src="services 2.jpg" alt="service 2">
+                    </div>
+                    <dt>customer support</dt>
+                    <dd>Offers customer support through ermail,phone or contact form to help users solve problems</dd>
+                    <div class="service 3">
+                    <img src="services 3.webp" alt="service 3">
+                    </div>
+                    <dt>Contact services</dt>
+                    <dd>Keeps users informed about new services,maintenance,notices,events and important announcements</dd>
+                </dl>
+                <div class="grid-container">
+                    <div class="card"></div>
+                    <h3>Standard tier</h3>
+                    <p>Offers dedicated live administration agents,priority troubleshooting piplines and instant ticketing resolutions.</p>
+                </div>
+            </div>
+            </section>
+            <!--service Request Form Component-->
+            <section class="form-container">
+                <h3 style="margin-bottom:1.5rem ; text-align: center;">Submit a service Request</h3>
+                <form action="#" method="post" onsubmit="event.preventDefault(); alert('Request submitted successfuly!');">
+                    <div class="form-group">
+                        <label for="name">Full name</label>
+                        <input type="text" id="name" required placeholder="enter your full name">
+                    </div>
+                    <div class="form-group">
+                        <label for="service">select service tier</label>
+                        <select id="service" required>
+                            <option value="">-- choose options </option>
+                            <option value="Standard">Standard tier support</option>
+                            <option value="premium">premium tier support</option>
+                            </select>
+                             </div>
+                             <div class="form-group">
+                                <label for="details">Request Details</label>
+                                <textarea id="details" rows="4" required placeholder="Describe what support you requir..."></textarea>
+                             </div>
+                            <button type="submit" class="btn-submit">submit Request</button>
+                                    </form>
+            </section>
+        </main>
+        <!--Footer Zone-->
+        <footer>
+            <p>&copy; 2026 ServicePlatform.All Rights Reserved.Designed for TVET Assessment</p>
+        </footer>
+    </body>
+</html>
